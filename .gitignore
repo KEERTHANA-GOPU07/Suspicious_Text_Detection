@@ -1,0 +1,13 @@
+# Large ML model files (DO NOT PUSH)
+models/
+data/
+*.safetensors
+*.pt
+*.bin
+checkpoint-*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
